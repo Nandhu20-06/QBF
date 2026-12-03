@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+.cache/
+*.log
+
+# ML Models (large binary files)
+ml/models/*.pkl
+ml/models/*.joblib
+ml/models/*.h5
+ml/data/raw/
+
+# Certificates store
+certificates/store/
+
+# Misc
+.DS_Store
+*.swp
+*.swo
+Thumbs.db
+.vscode/
+.idea/
+
+# Alembic
+alembic/versions/__pycache__/
